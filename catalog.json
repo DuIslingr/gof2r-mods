@@ -1,6 +1,6 @@
 {
  "format": 1,
- "updated": "2026-12-08T04:24:13Z",
+ "updated": "2026-12-08T18:26:38Z",
  "repository": "JoppieToppie/gof2r-mods",
  "mods": [
   {
@@ -25,8 +25,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/courier_ships-v1.0/courier_ships-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 406,
-   "downloads": 72,
+   "views": 418,
+   "downloads": 73,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/courier_ships-source.zip",
    "follows": null
   },
@@ -52,8 +52,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/epilogue-v1.0/epilogue-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 447,
-   "downloads": 79,
+   "views": 458,
+   "downloads": 81,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/epilogue-source.zip",
    "follows": null
   },
@@ -80,8 +80,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/exploding_bra-v1.0/exploding_bra-thumb.jpg",
    "published": "2026-11-19",
    "updated": "2026-11-19",
-   "views": 497,
-   "downloads": 35,
+   "views": 509,
+   "downloads": 36,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/exploding_bra-source.zip"
   },
   {
@@ -107,8 +107,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/frontier_systems-v1.1/frontier_systems-thumb.jpg",
    "published": "2026-11-19",
    "updated": "2026-11-21",
-   "views": 1037,
-   "downloads": 207,
+   "views": 1069,
+   "downloads": 209,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/frontier_systems-source.zip",
    "follows": null
   },
@@ -134,8 +134,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/heavy_ammo-v1.0/heavy_ammo-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 349,
-   "downloads": 29,
+   "views": 358,
+   "downloads": 30,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/heavy_ammo-source.zip",
    "follows": null
   },
@@ -161,8 +161,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/heavy_flight-v1.0/heavy_flight-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 352,
-   "downloads": 29,
+   "views": 363,
+   "downloads": 30,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/heavy_flight-source.zip",
    "follows": null
   },
@@ -188,8 +188,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/hired_guns-v1.0/hired_guns-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 280,
-   "downloads": 49,
+   "views": 288,
+   "downloads": 50,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/hired_guns-source.zip",
    "follows": null
   },
@@ -217,8 +217,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/kepler_guild-v1.0/kepler_guild-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 473,
-   "downloads": 82,
+   "views": 488,
+   "downloads": 83,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/kepler_guild-source.zip",
    "follows": null
   },
@@ -244,8 +244,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/khador_interference-v1.0/khador_interference-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 304,
-   "downloads": 39,
+   "views": 312,
+   "downloads": 40,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/khador_interference-source.zip",
    "follows": null
   },
@@ -271,8 +271,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/lost_shipment-v1.0/lost_shipment-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 308,
-   "downloads": 60,
+   "views": 315,
+   "downloads": 62,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/lost_shipment-source.zip",
    "follows": null
   },
@@ -296,8 +296,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/mass_effect_ships-v1.1/mass_effect_ships-thumb.jpg",
    "published": "2026-11-19",
    "updated": "2026-11-19",
-   "views": 656,
-   "downloads": 175,
+   "views": 674,
+   "downloads": 181,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/mass_effect_ships-source.zip",
    "follows": null
   },
@@ -323,8 +323,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/mixed_wings-v1.0/mixed_wings-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 287,
-   "downloads": 55,
+   "views": 295,
+   "downloads": 56,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/mixed_wings-source.zip",
    "follows": null
   },
@@ -351,7 +351,7 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/pirate_bounty-v1.0/pirate_bounty-thumb.jpg",
    "published": "2026-11-19",
    "updated": "2026-11-19",
-   "views": 307,
+   "views": 314,
    "downloads": 66,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/pirate_bounty-source.zip"
   },
@@ -378,8 +378,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/plasma_arsenal-v1.1/plasma_arsenal-thumb.jpg",
    "published": "2026-11-19",
    "updated": "2026-11-21",
-   "views": 632,
-   "downloads": 115,
+   "views": 650,
+   "downloads": 116,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/plasma_arsenal-source.zip",
    "follows": null
   },
@@ -405,8 +405,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/scavenger-v1.0/scavenger-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 271,
-   "downloads": 35,
+   "views": 279,
+   "downloads": 36,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/scavenger-source.zip",
    "follows": null
   },
@@ -432,7 +432,7 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sound_pack-v1.0/sound_pack-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 256,
+   "views": 266,
    "downloads": 54,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/sound_pack-source.zip",
    "follows": null
@@ -459,8 +459,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/tinkerers_bench-v1.0/tinkerers_bench-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 267,
-   "downloads": 40,
+   "views": 275,
+   "downloads": 41,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/tinkerers_bench-source.zip",
    "follows": null
   },
@@ -486,8 +486,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/turret_status-v1.0/turret_status-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 311,
-   "downloads": 61,
+   "views": 317,
+   "downloads": 62,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/turret_status-source.zip",
    "follows": null
   },
@@ -513,8 +513,8 @@
    "thumb": "https://github.com/JoppieToppie/gof2r-mods/releases/download/warlord_fleet-v1.0/warlord_fleet-thumb.jpg",
    "published": "2026-11-21",
    "updated": "2026-11-21",
-   "views": 515,
-   "downloads": 86,
+   "views": 533,
+   "downloads": 88,
    "source": "https://github.com/JoppieToppie/gof2r-mods/releases/download/sources/warlord_fleet-source.zip",
    "follows": null
   }
