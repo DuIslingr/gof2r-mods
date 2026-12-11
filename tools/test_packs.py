@@ -29,6 +29,7 @@ class PackTests(unittest.TestCase):
     def test_invalid_pack_cases_are_rejected(self):
         cases = [
             ("owner", "SomeoneElse"), ("members", []), ("tested", ""), ("designGoal", ""),
+            ("gameVersions", {"en": "1.0"}),
             ("minGameVersion", "99.0"), ("members", [self.pack["members"][0]] * 2),
             ("members", [{"id": "unknown", "minVersion": "1.0", "reason": "Missing"}]),
             ("members", [{"id": "hulls", "minVersion": "2.0", "reason": "Too new"}]),

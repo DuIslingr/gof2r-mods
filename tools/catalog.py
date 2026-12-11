@@ -514,9 +514,11 @@ def parse_pack(pack_id, data, cat):
     owner = data.get("owner")
     if not isinstance(owner, str) or not LOGIN_RE.fullmatch(owner):
         raise ModError("a pack needs its owner's GitHub login")
-    for field in ("description", "designGoal", "gameVersions", "loadOrder", "tested"):
-        if not english(text_of(data.get(field))).strip():
-            raise ModError("a pack needs " + field)
+    if not english(text_of(data.get("description"))).strip():
+        raise ModError("a pack needs description")
+    for field in ("designGoal", "gameVersions", "loadOrder", "tested"):
+        if not isinstance(data.get(field), str) or not data[field].strip():
+            raise ModError("a pack needs nonempty text for " + field)
     if not english(text_of(data.get("name"))).strip():
         raise ModError("a pack needs a name")
     for field in ("author", "minGameVersion", "maxGameVersion"):
